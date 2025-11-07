@@ -29,5 +29,5 @@ Preveriti, ali klik na državo na 3D globusu pravilno prikaže recepte, ki so po
 - Če ni receptov → izpiše se: _"Za izbrano državo ni receptov."_
 
 ## Kriteriji uspeha
-- API uspešno vrne podatke (status 200 OK).
+- API uspešno vrne in prikaže podatke.
 - UI se posodobi brez napak ali ponovnega nalaganja strani.
